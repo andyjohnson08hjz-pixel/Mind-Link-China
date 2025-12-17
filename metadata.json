@@ -1,0 +1,8 @@
+{
+  "name": "Mind-Link-China - Expat Life Assistant-外国人生活助手",
+  "description": "An all-in-one assistant for foreigners in China. Helps with translating menus, navigating maps, medical communication, and emergency flashcards using Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
